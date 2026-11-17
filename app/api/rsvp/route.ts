@@ -14,7 +14,7 @@ export async function POST(request: Request) {
   try {
     if (Number(request.headers.get('content-length') || 0) > 16000) return new Response(null, { status: 413 });
     const parsed = guestSchema.safeParse(await request.json());
-    if (!parsed.success) return Response.json({ error: 'Revisa tu nombre y la cantidad de personas (1 a 3).' }, { status: 400 });
+    if (!parsed.success) return Response.json({ error: 'Revisa tu nombre y la cantidad de personas (1 a 5).' }, { status: 400 });
     if (!await rateLimit(request, 'rsvp', 40)) return Response.json({ error: 'Demasiados envios. Intenta mas tarde.' }, { status: 429 });
     const g = parsed.data;
     const jar = await cookies();

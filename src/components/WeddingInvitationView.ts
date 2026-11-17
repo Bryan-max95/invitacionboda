@@ -233,7 +233,7 @@ export class WeddingInvitationView {
             </a>
             <a href="#cierre" class="mobile-nav-link" data-mobile-nav-link>
               <span class="mobile-nav-link__title">Asistir</span>
-              <span class="mobile-nav-link__sub">Registra hasta 3 personas</span>
+              <span class="mobile-nav-link__sub">Registra hasta 5 personas</span>
             </a>
           </nav>
 

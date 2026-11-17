@@ -49,7 +49,7 @@ try {
   assert.deepEqual(Buffer.from(await image.arrayBuffer()), jpeg);
   const guest = { id: guestId, fullName: 'Verificacion temporal automatizada', attendance: 'yes', guestCount: 2, guestNames: ['Verificacion temporal automatizada', 'Acompañante temporal'], message: '', recipientTarget: 'bryan' };
   assert.equal((await request('/api/rsvp', 'POST', { ...guest, fullName: '' }, false)).status, 400);
-  assert.equal((await request('/api/rsvp', 'POST', { ...guest, guestCount: 4, guestNames: [guest.fullName, 'Persona dos', 'Persona tres', 'Persona cuatro'] }, false)).status, 400);
+  assert.equal((await request('/api/rsvp', 'POST', { ...guest, guestCount: 6, guestNames: [guest.fullName, 'Persona dos', 'Persona tres', 'Persona cuatro', 'Persona cinco', 'Persona seis'] }, false)).status, 400);
   const confirmation = await request('/api/rsvp', 'POST', guest, false);
   assert.equal(confirmation.status, 200);
   const registered = (await (await request('/api/admin/guests')).json()).guests.find(g => g.id === guestId);
