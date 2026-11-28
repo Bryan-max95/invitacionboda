@@ -1,6 +1,6 @@
 import { loadEnvFile } from 'node:process';
 import { neon } from '@neondatabase/serverless';
-loadEnvFile('.env');
+loadEnvFile(process.argv[2] || '.env');
 const sql = neon(process.env.DATABASE_URL);
 await sql`CREATE TABLE IF NOT EXISTS wedding_settings (id integer PRIMARY KEY CHECK (id = 1), config jsonb NOT NULL, updated_at timestamptz NOT NULL DEFAULT now())`;
 await sql`CREATE TABLE IF NOT EXISTS wedding_photos (id text PRIMARY KEY CHECK (id IN ('bl-40','bl-66','bl-85','bl-94')), data bytea NOT NULL, updated_at timestamptz NOT NULL DEFAULT now())`;
