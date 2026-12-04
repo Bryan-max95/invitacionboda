@@ -22,5 +22,5 @@ export default function AdminPanelClient({ config }: { config: WeddingConfig }) 
     const response = await fetch('/api/admin/logout', { method: 'POST' });
     if (response.ok) window.location.assign('/panel.bwp.bl');
     else window.alert('No se pudo cerrar la sesión. Intenta nuevamente.');
-  }}>Cerrar sesión</button></div><header className="admin-dashboard-heading"><p>18 DICIEMBRE 2026 · LYNDEL &amp; BRYAN</p><h1>Todo para nuestro gran día</h1><span>Invitados, recuerdos y detalles en un solo lugar.</span></header><GuestList /><div ref={rootRef} /></div>;
+  }}>Cerrar sesión</button></div><header className="admin-dashboard-heading"><p>8 ENERO 2027 · LYNDEL &amp; BRYAN</p><h1>Todo para nuestro gran día</h1><span>Invitados, recuerdos y detalles en un solo lugar.</span></header><GuestList /><div ref={rootRef} /></div>;
 }

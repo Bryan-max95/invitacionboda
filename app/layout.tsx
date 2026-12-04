@@ -3,20 +3,20 @@ import React from 'react';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Lyndel & Bryan — Invitación de Boda | 18 de diciembre de 2026',
+  title: 'Lyndel & Bryan — Invitación de Boda | 8 de enero de 2027',
   description:
-    'Invitación de boda digital de Lyndel Pérez y Bryan Cárcamo — 18 de diciembre de 2026.',
+    'Invitación de boda digital de Lyndel Pérez y Bryan Cárcamo — 8 de enero de 2027.',
   openGraph: {
     title: 'Lyndel & Bryan — Invitación de Boda',
     description:
-      'Invitación de boda digital de Lyndel Pérez y Bryan Cárcamo — 18 de diciembre de 2026.',
+      'Invitación de boda digital de Lyndel Pérez y Bryan Cárcamo — 8 de enero de 2027.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Lyndel & Bryan — Invitación de Boda',
     description:
-      'Invitación de boda digital de Lyndel Pérez y Bryan Cárcamo — 18 de diciembre de 2026.',
+      'Invitación de boda digital de Lyndel Pérez y Bryan Cárcamo — 8 de enero de 2027.',
   },
 };
 

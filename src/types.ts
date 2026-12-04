@@ -31,12 +31,12 @@ export interface WeddingConfig {
     monogram: string;
   };
   date: {
-    isoDate: string; // YYYY-MM-DD (2026-12-18)
-    displayDate: string; // 18 de diciembre de 2026
-    shortDate: string; // 18/12/2026
+    isoDate: string; // YYYY-MM-DD (2027-01-08)
+    displayDate: string; // 8 de enero de 2027
+    shortDate: string; // 08/01/2027
     dayNumber: string; // 19
-    monthShort: string; // DIC
-    year: string; // 2026
+    monthShort: string; // ENE
+    year: string; // 2027
     timezone: string; // America/Tegucigalpa
   };
   time: {

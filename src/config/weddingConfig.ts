@@ -2,7 +2,7 @@ import { WeddingConfig } from '../types';
 
 /**
  * Archivo central de configuración de la invitación de boda.
- * Todos los datos de nombres, fecha (18 de diciembre de 2026), hora,
+ * Todos los datos de nombres, fecha (8 de enero de 2027), hora,
  * itinerario, nombre de la iglesia, dirección, enlace de ubicación y teléfonos de WhatsApp
  * se pueden modificar directamente desde aquí o desde el Panel de Administrador.
  */
@@ -17,12 +17,12 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
     monogram: 'L & B',
   },
   date: {
-    isoDate: '2026-12-18',
-    displayDate: '18 de diciembre de 2026',
-    shortDate: '18/12/2026',
-    dayNumber: '18',
-    monthShort: 'DIC',
-    year: '2026',
+    isoDate: '2027-01-08',
+    displayDate: '8 de enero de 2027',
+    shortDate: '08/01/2027',
+    dayNumber: '8',
+    monthShort: 'ENE',
+    year: '2027',
     timezone: 'America/Tegucigalpa',
   },
   time: {
